@@ -271,17 +271,17 @@ phase-2 island，支援就地文字編輯，這是可運作的體驗，而不是
    payloads 帶有 `<p data-minimal-bkt>` markers，並在頂層重建 islands；
    泛化方式是相同的根節點替換，再拒絕 slot 內的 island-class payload
    （它们需要嵌套岛，第 5 项）。套件应覆盖包含多个段落的 Word/Docs
-   paste 會以群組內的獨立區塊插入。
+   paste 會以群組內的獨立區塊落地。
    ✅ *已於 2026-08-09 上線*——capture-phase 純文字攔截已移除；slots 會透過
    主流程。`pasteInsert`/`pasteBlocksInsert` 會取得游標所在的 block root
    （`blockRootOf`，每个根执行括号标记扫描 + 列表提升），因此经过清理的 Docs/Word
-   payloads 會在群組內以獨立真實區塊插入，並在儲存時拼接。Guards、
+   payloads 會在群組內以獨立真實區塊落地，並在儲存時拼接。Guards、
    全部以 SELECTION 的插槽为依据（`selSlot` — 对合成事件而言，e.target 毫无用处
    ClipboardEvents（在 body 上分派）：嵌入 URL 快速路径和剪贴板
    image FILES 維持在頂層（slot 中的 media flow 是未來工作；僅檔案貼上
    在 slot 中是無操作），而 `text/x-minimal-blocks` payload 只有在以下情況才會拼接到 slot 中
    每個區段都可編輯——island 類別的 payload 會落入 html/text
-   flavor 中並以 prose 插入。Suite：container-slots 44（多區塊 html 貼上已儲存
+   flavor 中並以 prose 落地。Suite：container-slots 44（多區塊 html 貼上已儲存
    群組內部，多行文字 → 段落，拒絕 island payload）；這兩個
    舊有的 plain-paste 檢查已翻轉為驗證 rich 行為。鄰近項目為綠色：paste
    37、island-runs 21、media-flow 14、undo-toast 22、island-copy 14、attr-carry 20。

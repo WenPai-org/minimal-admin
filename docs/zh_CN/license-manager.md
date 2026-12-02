@@ -410,7 +410,7 @@ Gravity Forms 2,543 个站点，Gravity SMTP 1,440 个，Elementor Pro 1,191 个
 6. **低成本收益**：~~Perfmatters~~（142）和 ~~GP Premium~~ 都获得了
    本轮没有专门的读取器（通用扫描不会覆盖它们：
    已重命名且选项名称不标准）。~~Search & Filter Pro~~ 已交付
-   （2026-07-19，v0.20.0：通过他们自己的 REST 使用真实密钥跑通完整流程
+   （2026-07-19，v0.20.0：通过他们自己的 REST 使用真实密钥完成完整闭环
    控制器可调用对象）。供应商代码仍未提供：Unlimited
    Elements、Stackable Premium、Permalink Manager Pro（验证
    Freemius/EDD 扫描会将这些项目点亮）。
@@ -543,7 +543,7 @@ Smush Pro、SearchWP、Gravity Perks、Rank Math Pro、Perfmatters、GP Premium�
 WP All Import/Export Pro、Slider Revolution、LayerSlider、Avada、Envato
 Market、The Events Calendar 系列 + StellarWP Uplink、Smash Balloon 系列，
 Yoast SEO Premium MyYoast）。Search & Filter Pro 和 Admin Columns Pro 加入了
-2026-07-19（v0.20.0），两者都跑通了真实密钥的完整流程。
+2026-07-19（v0.20.0），两者都完成了真实密钥的完整闭环。
 
 截至 v0.24.0、2026-08-06：WPForms Pro 于 2026-08-06 加入（
 第一个 Awesome Motive 系列供应商；伪造密钥已验证，真实密钥测试为
